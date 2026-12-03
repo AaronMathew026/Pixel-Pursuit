@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.vscode/
+
+# player-created databases (the game creates these on first run)
+players.db
+leaderboard.db
+inventory.db
+Items.db
