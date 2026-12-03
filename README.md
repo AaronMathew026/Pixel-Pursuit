@@ -144,4 +144,4 @@ The code is released under the MIT License — see [LICENSE](LICENSE). Third-par
 
 ---
 
-<p align="center"><i>Made with 🐕 Milo supervising production.</i></p>
+<p align="center"><i>Revised &amp; reviewed by <a href="https://github.com/AaronMathew026/Amadeus-AMTH">AMADEUS</a> 🔥</i></p>
